@@ -1,10 +1,10 @@
-# Hi there! Please have a look at the following stuff you can prepare for the Hackathon.
+# Hi there! Please have a look at the following stuff.
 
 ## Prerequisites: Basic knowledge of 
 * HTML5 
 * CSS
 * ES6 
-* **Most important** is [React](https://reactjs.org) You can access an introduction on the provided link.
+* **Most important** is [React](https://reactjs.org). You can access an introduction on the provided link.
 
 ## Regarding React it would also be nice if you could have a look at the following components:
 * [Redux]( https://redux.js.org/basics/usage-with-react) Basically a big container for data
