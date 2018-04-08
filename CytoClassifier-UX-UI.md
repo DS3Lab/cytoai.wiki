@@ -1,12 +1,13 @@
 # Hi there! Please have a look at the following stuff you can prepare for the Hackathon.
 
 ## Prerequisites: Basic knowledge of 
+
 * HTML5 
 * CSS
 * ES6 
 I recommend the tutorial from [w3schools.com](https://www.w3schools.com/html/default.asp)
 
-**Most important** is a basic understanding of **[React]**(https://reactjs.org) 
+**Most important** is [React] (https://reactjs.org) 
 You can access an introduction on the provided link.
 
 Regarding React it would also be nice if you could have a look at the following components:
