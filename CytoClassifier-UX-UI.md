@@ -10,7 +10,7 @@
 * [Redux]( https://redux.js.org/basics/usage-with-react) Basically a big container for data
 * [React DnD](http://react-dnd.github.io/react-dnd/) A high-order component for handling Drag and Drop actions
 
-If you want to have one tutorial cover all please have a look on [React 16 - The Complete Guide (incl. React Router 4 & Redux)](https://www.udemy.com/react-the-complete-guide-incl-redux/). It cost's about 11€ but it's absolutely worth it. 
+If you want to have one tutorial cover all please have a look on [React 16 - The Complete Guide (incl. React Router 4 & Redux)](https://www.udemy.com/react-the-complete-guide-incl-redux/). It costs about 11€ but it's absolutely worth it. 
 
 ## Codebase
 Yay! There is already something done. Check [this](https://github.com/AlexChrisF/Classifier/tree/development) out!
