@@ -7,7 +7,7 @@
 * **Most important** is [React](https://reactjs.org). You can access an introduction on the provided link.
 
 ## Regarding React it would also be nice if you could have a look at the following components:
-* [Redux]( https://redux.js.org/basics/usage-with-react) Basically a big container for data
+* [Redux]( https://redux.js.org/basics/usage-with-react) Helps to handle states
 * [React DnD](http://react-dnd.github.io/react-dnd/) A high-order component for handling Drag and Drop actions
 
 If you want to have one tutorial cover all please have a look on [React 16 - The Complete Guide (incl. React Router 4 & Redux)](https://www.udemy.com/react-the-complete-guide-incl-redux/). It costs about 11€ but it's absolutely worth it. 
