@@ -13,7 +13,7 @@
 If you want to have one tutorial cover all please have a look on [React 16 - The Complete Guide (incl. React Router 4 & Redux)](https://www.udemy.com/react-the-complete-guide-incl-redux/). It cost's about 11€ but it's absolutely worth it. 
 
 ## Codebase
-Yay! There is already something done. Check [this](https://github.com/AlexChrisF/Classifier/tree/development)!
+Yay! There is already something done. Check [this](https://github.com/AlexChrisF/Classifier/tree/development) out!
 Make sure to clone the development branch.
 For further understanding of the existing codebase I will create a nice README till next week.
 
