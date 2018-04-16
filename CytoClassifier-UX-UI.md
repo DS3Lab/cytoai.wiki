@@ -14,7 +14,7 @@ If you want to have one tutorial cover all please have a look on [React 16 - The
 
 ## Codebase
 Yay! There is already something done. Check [this](https://github.com/AlexChrisF/Classifier/tree/development) out!
-Make sure to clone the development branch.
+Make sure to use the development branch.
 For further understanding of the existing codebase I will create a nice README till next week.
 
 Thank you all for participating and helping to make this come true!
