@@ -4,8 +4,8 @@
 
 | Time        | Curriculum           | Notes  |
 | ------------- |:-------------:| -----:|
-| 11 am      | Arrival & Get together |  |
-| 12:30 - 2pm      | Lunch & Altstadt Walk     |  |
+| 11am - 12:30am      | Arrival & Get together |  |
+| 12:30am - 2pm      | Lunch & Altstadt Walk     |  |
 | 2pm - 6pm | Learning & Coding & Socializing      |    |
 
 ### 19th April - Intro, Ideation and Coding
