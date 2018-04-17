@@ -17,6 +17,20 @@ Yay! There is already something done. Check [this](https://github.com/AlexChrisF
 Make sure to use the development branch.
 For further understanding of the existing codebase I will create a nice README till next week.
 
+
+##Goals
+I ordered the following tasks from easy to hard
+
+* Counter: Show how many pictures were labeled for each category
+* Delete image: Make it possible to delete a selected image
+* Implement Dropzone: Make it possible to drag and drop from OS into Browser window
+* Make number of displayed pictures per row adjustable
+* Filters: Make it possible to apply several filters such as showing only one category
+* Multi selection: Make it possible to drag and drop more than one picture
+* Hotkeys: Make it possible to go through pictures with arrow keys and label them by clicking 12345..
+* Export/Import: Make it possible to export and import labels
+
+
 Thank you all for participating and helping to make this come true!
 
 
