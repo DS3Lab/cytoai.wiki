@@ -19,7 +19,7 @@ For further understanding of the existing codebase I will create a nice README t
 
 
 ## Goals
-I ordered the following tasks from easy to not so easy
+I arranged the following tasks from easy to not so easy
 
 1. Counter: Show how many pictures were labeled for each category
 2. Delete image: Make it possible to delete a selected image
