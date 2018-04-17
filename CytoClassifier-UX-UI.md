@@ -21,14 +21,14 @@ For further understanding of the existing codebase I will create a nice README t
 ## Goals
 I ordered the following tasks from easy to hard
 
-+ Counter: Show how many pictures were labeled for each category
-* Delete image: Make it possible to delete a selected image
-* Implement Dropzone: Make it possible to drag and drop from OS into browser window
-* Make number of displayed pictures per row adjustable
-* Filters: Make it possible to apply several filters such as showing only one category
-* Multi selection: Make it possible to drag and drop more than one picture
-* Hotkeys: Make it possible to go through pictures with arrow keys and label them by clicking 12345..
-* Export/Import: Make it possible to export and import labels
++ 1. Counter: Show how many pictures were labeled for each category
++ 2. Delete image: Make it possible to delete a selected image
++ 3. Implement Dropzone: Make it possible to drag and drop from OS into browser window
++ 4. Make number of displayed pictures per row adjustable
++ 5. Filters: Make it possible to apply several filters such as showing only one category
++ 6. Multi selection: Make it possible to drag and drop more than one picture
++ 7. Hotkeys: Make it possible to go through pictures with arrow keys and label them by clicking 12345..
++ 8. Export/Import: Make it possible to export and import labels
 
 
 Thank you all for participating and helping to make this come true!
