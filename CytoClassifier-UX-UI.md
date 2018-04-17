@@ -18,7 +18,7 @@ Make sure to use the development branch.
 For further understanding of the existing codebase I will create a nice README till next week.
 
 
-##Goals
+## Goals
 I ordered the following tasks from easy to hard
 
 * Counter: Show how many pictures were labeled for each category
