@@ -1,5 +1,7 @@
 # Schedule
 
+Location: [R40, Sorell Hotel Rütli, Zähringerstrasse, Zurich, Switzerland](https://www.google.com/maps/place/Sorell+Hotel+R%C3%BCtli/@47.3761584,8.5443991,15z/data=!4m7!3m6!1s0x0:0x7d4004d3d1247c8f!5m1!1s2018-04-29!8m2!3d47.3761584!4d8.5443991)
+
 ### 18th April - Prehack Meeting
 
 | Time        | Curriculum           | Notes  |
