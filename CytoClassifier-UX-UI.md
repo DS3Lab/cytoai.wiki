@@ -21,7 +21,7 @@ For further understanding of the existing codebase I will create a nice README t
 ## Goals
 I ordered the following tasks from easy to hard
 
-* Counter: Show how many pictures were labeled for each category
++ Counter: Show how many pictures were labeled for each category
 * Delete image: Make it possible to delete a selected image
 * Implement Dropzone: Make it possible to drag and drop from OS into browser window
 * Make number of displayed pictures per row adjustable
