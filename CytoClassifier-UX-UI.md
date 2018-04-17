@@ -23,7 +23,7 @@ I ordered the following tasks from easy to hard
 
 * Counter: Show how many pictures were labeled for each category
 * Delete image: Make it possible to delete a selected image
-* Implement Dropzone: Make it possible to drag and drop from OS into Browser window
+* Implement Dropzone: Make it possible to drag and drop from OS into browser window
 * Make number of displayed pictures per row adjustable
 * Filters: Make it possible to apply several filters such as showing only one category
 * Multi selection: Make it possible to drag and drop more than one picture
