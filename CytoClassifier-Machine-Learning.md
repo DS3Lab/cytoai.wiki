@@ -29,3 +29,7 @@ More infos [here](https://js.tensorflow.org/tutorials/tfjs-layers-for-keras-user
 - Implement and train nn on BBBC021 and port it to tensorflow.js [Link to cropped cells](https://drive.google.com/file/d/0BzqMoW6EWwvoQVgyQnlYMVRFYjA/view?usp=sharing)
 
 @daviddao
+
+### Cool examples
+
+Yolo9000 in the browser [Link](https://modeldepot.github.io/tfjs-yolo-tiny-demo/)
