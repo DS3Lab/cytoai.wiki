@@ -26,6 +26,6 @@ More infos [here](https://js.tensorflow.org/tutorials/tfjs-layers-for-keras-user
 - Implement *Confusion Matrices / Cross Validation*
 
 ### Pretrained Model (from python in js)
-- Implement and train nn on BBBC21 and port it to tensorflow.js
+- Implement and train nn on BBBC021 and port it to tensorflow.js
 
 @daviddao
