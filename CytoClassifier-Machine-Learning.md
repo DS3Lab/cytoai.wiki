@@ -27,6 +27,7 @@ More infos [here](https://js.tensorflow.org/tutorials/tfjs-layers-for-keras-user
 
 ### Pretrained Model (from python in js)
 - Implement and train nn on BBBC021 and port it to tensorflow.js [Link to cropped cells](https://drive.google.com/file/d/0BzqMoW6EWwvoQVgyQnlYMVRFYjA/view?usp=sharing)
+[Link to Metadata](https://data.broadinstitute.org/bbbc/BBBC021/)
 
 @daviddao
 
